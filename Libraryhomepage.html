@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> NEST LIBRARY HOME PAGE </title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: rgb(235, 146, 88);
+        }
+
+        h1{
+            text-align: center;
+            color: rgb(145, 109, 152);
+        }
+
+        h2{
+            color: rgba(62, 240, 62, 0.619);
+        }
+
+        table{
+            width: 100%;
+            background-color: rgb(204, 220, 127);
+        }
+
+        td{
+            padding: 10px;
+        }
+
+        input{
+            padding: 5px;
+        }
+
+        button{
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> NEST LIBRARY </h1>
+
+    <hr>
+
+    <h2>Home</h2>
+    <p>Welcome to NEST Library. We provide books for students and readers.</p>
+
+    <h2>Book Categories</h2>
+    <ul>
+        <li>Science</li>
+        <li>Technology</li>
+        <li>History</li>
+        <li>Literature</li>
+    </ul>
+
+    <h2>About Us</h2>
+    <p>
+        NEST Library has a large collection of books,
+        magazines and journals. It helps students
+        improve their knowledge and skills.
+    </p>
+
+    <h2>Membership Form</h2>
+
+    <table border="1">
+    <tr> 
+            <td>Name</td>
+            <td><input type="text" id="name"></td>
+        </tr>
+
+        <tr>
+            <td>Email</td>
+            <td><input type="email" id="email"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <button onclick="showMessage()">Join</button>
+            </td>
+        </tr>
+    </table>
+
+    <p id="msg"></p>
+
+    <script>
+        function showMessage()
+        {
+            var name = document.getElementById("name").value;
+
+            document.getElementById("msg").innerHTML =
+            "Welcome " + name + "! Membership Successful.";
+        }
+    </script>
+
+</body>
+</html>
